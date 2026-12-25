@@ -1,5 +1,5 @@
 {
-  "name": "matgen-ua",
+  "name": "matgenua",
   "main": "./worker_uk.js",
   "compatibility_date": "2026-12-25"
 }
