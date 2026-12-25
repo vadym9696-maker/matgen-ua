@@ -1,4 +1,4 @@
-x// Generator core (українська версія) extracted from ГЕНЕРАТОР МАТУ 0.946.
+// Generator core (українська версія) extracted from ГЕНЕРАТОР МАТУ 0.946.
 // Telegram adapter supplies the small DOM-like settings interface used by the original engine.
 'use strict';
 
