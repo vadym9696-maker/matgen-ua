@@ -1,5 +1,11 @@
 {
   "name": "matgenua",
   "main": "./worker_uk.js",
-  "compatibility_date": "2026-12-25"
+  "compatibility_date": "2026-12-25",
+  "kv_namespaces": [
+    {
+      "binding": "BOT_SETTINGS",
+      "id": "matgenua-settings"
+    }
+  ]
 }
